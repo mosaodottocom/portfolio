@@ -20,6 +20,20 @@
 
 const WORKS = [
   {
+    title: "かれる 配信KV", en: "ON STAGE", category: "kv",
+    image: "images/karel-stage.jpg", client: "かれる", year: "2026",
+    fanart: false,
+    note: "配信用キービジュアル。芝居小屋の開演。",
+    color: { bg: "#1c1310", ink: "#f3e6d6", acc: "#e0703a", acc2: "#c9302c" },
+  },
+  {
+    title: "RIDE or DIE", en: "RIDE OR DIE", category: "kv",
+    image: "images/ride-or-die.jpg", client: "", year: "2026",
+    fanart: true,
+    note: "Wuyang & Shion。",
+    color: { bg: "#0c0c12", ink: "#f3ecdf", acc: "#ec2d31", acc2: "#2bb5ee" },
+  },
+  {
     title: "ILLARI — DAWN", en: "ILLARI", category: "kv",
     image: "images/illari.jpg", client: "", year: "2026",
     fanart: true,
