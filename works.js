@@ -110,6 +110,20 @@ const WORKS = [
     note: "配信用キービジュアル。芝居小屋の開演。",
     color: { bg: "#1c1310", ink: "#f3e6d6", acc: "#e0703a", acc2: "#c9302c" },
   },
+  {
+    title: "エイムに嫌われている 配信告知", en: "LOCKED ON", category: "kv",
+    image: "images/aim2-lockedon.jpg", client: "エイムに嫌われている", year: "2026",
+    fanart: false,
+    note: "配信告知のサムネイル。ロックオン。",
+    color: { bg: "#131813", ink: "#f4f1e6", acc: "#b5d54c", acc2: "#e94c43" },
+  },
+  {
+    title: "ねるは 配信サムネ", en: "PRESS START", category: "kv",
+    image: "images/neruha-pressstart.jpg", client: "ねるは", year: "2026",
+    fanart: false,
+    note: "配信サムネイル。道路に描かれた「配信」。",
+    color: { bg: "#2a0b0a", ink: "#f6f1e8", acc: "#ffd0de", acc2: "#f05428" },
+  },
 ];
 
 // =====================================================================
