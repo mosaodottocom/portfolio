@@ -124,6 +124,13 @@ const WORKS = [
     note: "配信サムネイル。道路に描かれた「配信」。",
     color: { bg: "#2a0b0a", ink: "#f6f1e8", acc: "#ffd0de", acc2: "#f05428" },
   },
+  {
+    title: "1zU 待機画面", en: "NOW LOADING", category: "kv",
+    image: "images/izu-nowloading.jpg", client: "1zU", year: "2026",
+    fanart: false,
+    note: "配信の待機画面。落書きの壁。",
+    color: { bg: "#0e100f", ink: "#f8fbf9", acc: "#77e6bb", acc2: "#f0a4d5" },
+  },
 ];
 
 // =====================================================================
