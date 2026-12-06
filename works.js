@@ -148,7 +148,7 @@ const PROFILE = {
   kinds: ["キービジュアル・ポスター", "X / YouTube ヘッダー", "配信用ビジュアル", "ロゴ"],
   contactLead: "ご依頼・ご相談はこちらから。",
   // 「ご依頼・ご相談」ボタンと CONTACT の一番目のボタンの行き先
-  dm: { label: "XでDMを送る  @msoao_design", url: "https://x.com/msoao_design" },
+  dm: { label: "XでDMを送る  @mosao_design", url: "https://x.com/mosao_design" },
   // CONTACT に追加で並べるリンク。例: { label: "YouTube", url: "https://www.youtube.com/@xxxx" },
   links: [],
   // ファンアート作品が1つでもあると、トップとABOUTに表示されます

@@ -15,7 +15,7 @@
 
 ## プロフィール・リンクの変更
 `works.js` の下のほうの `PROFILE` を書き換える。
-- `dm` … 「ご依頼・ご相談」ボタンの行き先（いまは X の @msoao_design）
+- `dm` … 「ご依頼・ご相談」ボタンの行き先（いまは X の @mosao_design）
 - `links` … CONTACT に追加で並べるリンク（YouTube など）
 - `about` … ABOUT に出す自己紹介文。空なら何も出ない
 - 作品の `fanart: true` … 「FAN ART（非公式の二次創作）」の表記を付ける
